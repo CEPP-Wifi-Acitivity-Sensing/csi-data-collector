@@ -1,0 +1,9 @@
+.venv/
+.vscode/
+__pycache__/
+
+# ESP-IDF generated files
+build/
+sdkconfig
+sdkconfig.old
+managed_components/

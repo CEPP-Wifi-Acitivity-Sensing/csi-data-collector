@@ -1,0 +1,26 @@
+# Python dependencies for csi_data_read_parse.py
+# Install with: pip install -r requirements.txt
+
+# Data processing
+numpy>=1.24,<2.0
+pandas
+h5py>=3.9
+
+# Serial communication
+pyserial
+
+# GUI framework
+PyQt5
+
+# Scientific plotting
+pyqtgraph
+matplotlib
+
+# Scientific computing
+scipy
+statsmodels
+
+# Skeletonization and image processing
+opencv-python>=4.8
+rtmlib
+onnxruntime-gpu
